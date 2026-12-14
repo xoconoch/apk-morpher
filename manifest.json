@@ -6,7 +6,7 @@
       "package": "app.morphe.android.youtube",
       "source": "morphe",
       "arch": "arm64-v8a",
-      "source_signature": "MorpheApp/morphe-cli@v2.7.0|MorpheApp/morphe-patches@v2.5.0",
+      "source_signature": "MorpheApp/morphe-cli@v2.7.0|MorpheApp/morphe-patches@v2.6.0",
       "apk": "youtube-arm64-v8a-morphe-v21.35.448.apk",
       "built_version": "21.35.448"
     },
@@ -16,7 +16,7 @@
       "package": "app.morphe.android.apps.youtube.music",
       "source": "morphe",
       "arch": "arm64-v8a",
-      "source_signature": "MorpheApp/morphe-cli@v2.7.0|MorpheApp/morphe-patches@v2.5.0",
+      "source_signature": "MorpheApp/morphe-cli@v2.7.0|MorpheApp/morphe-patches@v2.6.0",
       "apk": "youtube-music-arm64-v8a-morphe-v9.35.54.apk",
       "built_version": "9.35.54"
     },
@@ -26,7 +26,7 @@
       "package": "com.reddit.frontpage",
       "source": "morphe",
       "arch": "arm64-v8a",
-      "source_signature": "MorpheApp/morphe-cli@v2.7.0|MorpheApp/morphe-patches@v2.5.0",
+      "source_signature": "MorpheApp/morphe-cli@v2.7.0|MorpheApp/morphe-patches@v2.6.0",
       "apk": "reddit-arm64-v8a-morphe-v2026.40.0.apk",
       "built_version": "2026.40.0"
     },
